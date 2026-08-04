@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+
+# Downloaded model weights (~148 MB). Get them with: pnpm run model
+models/
+
+# Uploads and converted audio
+data/
+
+.env
+*.log
+.DS_Store
